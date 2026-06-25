@@ -1,0 +1,8 @@
+Policy ID,Policy name,Related controls,Policy owner,Policy status,Last reviewed date,Next review date,Approver,Gap notes
+POL-001,Information Security Policy,A.5.1,Head of GRC,Approved,2026-01-15,2027-01-15,Board Security Committee,Annual review calendar required.
+POL-002,Access Control Standard,A.5.15; A.5.18,IAM Manager,Under review,2025-11-10,2026-07-30,CISO,Privileged access section requires update.
+POL-003,Asset Management Procedure,A.5.9,IT Asset Manager,Draft,2025-09-01,2026-07-15,Head of IT,Ownership model incomplete.
+POL-004,Incident Response Procedure,A.5.24,SOC Manager,Approved,2026-02-05,2027-02-05,CISO,RCA evidence storage to be improved.
+POL-005,Vulnerability Management Standard,A.8.8,Vulnerability Manager,Under review,2025-12-01,2026-07-20,CISO,SLA breach reporting needs dashboard.
+POL-006,Endpoint Security Baseline,A.8.1,Endpoint Security Lead,Approved,2026-03-12,2026-09-12,CISO,Coverage target set to 95%.
+POL-010,Logging and Monitoring Standard,A.8.15,SIEM Lead,Draft,2025-07-05,2026-07-25,SOC Manager,Log source coverage and retention evidence missing.

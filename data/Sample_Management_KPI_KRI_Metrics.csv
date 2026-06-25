@@ -1,0 +1,11 @@
+Metric,Current value,Target/threshold,RAG status,Notes
+Controls displayed in public sample,15,15,Green,Risk-focused excerpt spanning all four Annex A themes.
+Full controls assessed privately,93,93,Green,Complete working pack retained privately and available for interview demonstration.
+Themes represented,4,4,Green,"Organizational, People, Physical, and Technological."
+Implemented controls in sample,3,Context only,Green,Sample is intentionally weighted toward improvement opportunities.
+Partially implemented controls in sample,7,Reduce,Amber,Operating but incomplete evidence or maturity.
+Not implemented controls in sample,2,0,Red,Formal implementation is missing.
+Evidence-missing controls in sample,3,0,Red,Operation is claimed but reliable evidence is not retained.
+Sample improvement opportunities,12,Reduce,Amber,All non-implemented statuses in the public excerpt.
+Critical-risk gaps in sample,2,0,Red,Critical items require immediate ownership and treatment.
+High-risk gaps in sample,7,Reduce,Red,High-risk items require management attention.

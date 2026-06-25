@@ -1,0 +1,4 @@
+Source ID,Source name,URL,Usage note
+SRC-001,DQS summary of ISO 27001:2022 Annex A,https://www.dqsglobal.com/en/explore/blog/iso-27001-annex-a,Used only to verify that ISO/IEC 27001:2022 Annex A has 93 controls across four themes.
+SRC-002,DataGuard Annex A overview,https://www.dataguard.com/iso-27001/annex-a/,Used only to verify full Annex A count and theme structure.
+SRC-003,Project instruction file,User-provided attached brief,"Project scope, deliverable structure, dummy-data requirement, and non-copyright wording rule."

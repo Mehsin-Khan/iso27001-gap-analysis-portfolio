@@ -1,0 +1,5 @@
+Asset ID,Asset name,Asset type,Business owner,Technical owner,Criticality,Location,Security tool coverage,Last scan date,Asset status,Related control
+AST-002,GF-EDR-Console,Security Platform,CISO,Endpoint Security Lead,Critical,Cloud,"SentinelOne, SIEM",2026-06-22,Active,A.8.1
+AST-006,GF-SIEM,Security Platform,SOC Manager,SIEM Lead,Critical,Data Center,SIEM,2026-06-21,Active,A.8.15
+AST-008,GF-Laptop-Fleet,Endpoint Fleet,Business Units,Endpoint Security Lead,High,Bahrain/Remote,"Defender, SentinelOne, Intune",2026-06-23,Active,A.8.1
+AST-011,GF-DataWarehouse,Database,Finance Director,Database Administrator,Critical,Azure,"Encryption, SIEM, Vulnerability Scanner",2026-06-17,Active,A.8.24

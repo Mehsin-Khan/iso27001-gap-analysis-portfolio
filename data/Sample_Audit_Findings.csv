@@ -1,0 +1,5 @@
+Finding ID,Finding title,Related control,Finding type,Severity,Owner,Status,Recommended action
+AUD-001,Access review evidence incomplete,A.5.18,Minor nonconformity,High,IAM Manager,Open,Complete review evidence and owner sign-off.
+AUD-002,Endpoint coverage below target,A.8.1,Observation,High,Endpoint Security Lead,In progress,Onboard missing endpoints and track exceptions.
+AUD-003,SIEM log source evidence missing,A.8.15,Minor nonconformity,High,SIEM Lead,Open,Attach log source inventory and monitoring checks.
+AUD-005,Vulnerability SLA breaches not escalated,A.8.8,Minor nonconformity,Critical,Vulnerability Manager,Open,Escalate overdue critical vulnerabilities to management.

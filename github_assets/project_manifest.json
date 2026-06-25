@@ -1,0 +1,51 @@
+{
+  "project": "ISO/IEC 27001:2022 Gap Analysis Portfolio — Public Sample",
+  "company": "GulfFin Digital Services (fictional)",
+  "data_type": "Synthetic sample data only",
+  "public_controls_included": 15,
+  "annex_a_themes_represented": 4,
+  "private_master_control_coverage": 93,
+  "private_workbook_included": false,
+  "control_wording": "Paraphrased/original wording, not ISO standard text",
+  "public_sample_controls": [
+    "A.5.1",
+    "A.5.9",
+    "A.5.15",
+    "A.5.18",
+    "A.5.24",
+    "A.6.1",
+    "A.6.3",
+    "A.6.8",
+    "A.7.1",
+    "A.7.4",
+    "A.7.8",
+    "A.8.1",
+    "A.8.8",
+    "A.8.15",
+    "A.8.24"
+  ],
+  "tables": {
+    "Sample_ISO_Control_Register": 15,
+    "Sample_ISO_Gap_Matrix": 15,
+    "Sample_Evidence_Register": 15,
+    "Sample_Risk_Register": 10,
+    "Sample_Risk_Treatment_Plan": 10,
+    "Sample_Corrective_Action_Tracker": 12,
+    "Sample_Access_Review_Findings": 2,
+    "Sample_Asset_Register": 4,
+    "Sample_Audit_Findings": 4,
+    "Sample_Incident_Findings": 1,
+    "Sample_Management_KPI_KRI_Metrics": 10,
+    "Sample_Policy_Register": 7,
+    "Sample_Vulnerability_Findings": 2,
+    "Sources_and_Notes": 3
+  },
+  "sample_metrics": {
+    "implemented": 3,
+    "partial": 7,
+    "not_implemented": 2,
+    "evidence_missing": 3,
+    "high_risk": 7,
+    "critical_risk": 2
+  }
+}

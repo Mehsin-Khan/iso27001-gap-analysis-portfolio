@@ -1,0 +1,3 @@
+Finding ID,Application/system,Business owner,Review period,Sample size,Exceptions found,Completion %,Risk rating,Related control,Status,Remediation action
+AR-001,CoreBanking API,Digital Banking Head,Q2 2026,120,8,93,High,A.5.18,Open,Remove stale privileged access and document owner sign-off.
+AR-005,SIEM Platform,SOC Manager,Q2 2026,25,1,96,Medium,A.8.15,In progress,Review analyst permissions and service accounts.
